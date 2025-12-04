@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/swipeRefresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F8FAFB">
+
+        <TextView
+            android:id="@+id/tvTitleManage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Quizzes"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="6dp"/>
+
+        <TextView
+            android:id="@+id/tvQuizzesEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No quizzes found"
+            android:visibility="gone"
+            android:padding="8dp"
+            android:textColor="#666"/>
+
+        <ProgressBar
+            android:id="@+id/progressLoading"
+            style="?android:attr/progressBarStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvQuizzes"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnCreateQuiz"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Create new quiz"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <LinearLayout android:orientation="vertical" android:padding="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView android:text="Question text" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etQuestionText" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="E.g. What is 2+2?" />
+
+        <TextView android:text="Options (min 2)" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etOpt1" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Option 1"/>
+        <EditText android:id="@+id/etOpt2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Option 2"/>
+        <EditText android:id="@+id/etOpt3" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Option 3 (optional)"/>
+        <EditText android:id="@+id/etOpt4" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Option 4 (optional)"/>
+
+        <TextView android:text="Correct option" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioGroup android:id="@+id/rgCorrect" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/rbOpt1" android:text="1" android:checked="true" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbOpt2" android:text="2" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbOpt3" android:text="3" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbOpt4" android:text="4" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+    </LinearLayout>
+</ScrollView>
